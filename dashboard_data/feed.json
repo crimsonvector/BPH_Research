@@ -21,9 +21,9 @@
       "aeza",
       "sanctioned"
     ],
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-03",
     "last_seen_utc": "2026-11-24",
-    "stale_days": 8
+    "stale_days": 9
   },
   {
     "id": "delivery-evriupdate-aeza-2026-07",
@@ -47,8 +47,8 @@
       "sanctioned",
       "dns-on-bph"
     ],
-    "last_verified": "2026-12-02",
-    "last_seen_utc": "2026-12-01",
+    "last_verified": "2026-12-03",
+    "last_seen_utc": "2026-12-03",
     "stale_days": 0
   },
   {
@@ -74,9 +74,9 @@
       "vdsina",
       "cloudflare-fronted"
     ],
-    "last_verified": "2026-12-02",
+    "last_verified": "2026-12-03",
     "last_seen_utc": "2026-12-01",
-    "stale_days": 0
+    "stale_days": 1
   },
   {
     "id": "meshcentral-23-94-252-217-2026-06",
@@ -98,8 +98,8 @@
       "aeza",
       "remote-access"
     ],
-    "last_verified": "2026-12-02",
-    "last_seen_utc": "2026-12-02",
+    "last_verified": "2026-12-03",
+    "last_seen_utc": "2026-12-03",
     "stale_days": 0
   }
 ]
