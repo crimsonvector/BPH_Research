@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-12-08T11:10:10+00:00",
+  "generated_utc": "2026-12-09T11:10:09+00:00",
   "provider_count": 79,
-  "published_finding_count": 4,
-  "held_finding_count": 9,
+  "published_finding_count": 3,
+  "held_finding_count": 10,
   "source_last_updated": "2026-11-10",
   "schema": {
     "providers": 1,

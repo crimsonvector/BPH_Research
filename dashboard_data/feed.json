@@ -1,31 +1,5 @@
 [
   {
-    "id": "aeza-comfyui-cryptojacking-2026-08",
-    "title": "GPU/AI-host (ComfyUI) cryptojacking run from sanctioned Aeza",
-    "date": "2026-09-10",
-    "first_observed": "2026-08-17",
-    "category": "cryptojacking",
-    "family": "GPU/AI-host cryptojacking (mass ComfyUI scanning + miners)",
-    "confidence": "high",
-    "status": "active",
-    "asn": "AS210644",
-    "provider": "Aeza International Ltd (AS210644)",
-    "bph_link": "Aeza International Ltd",
-    "vt": "4 malicious",
-    "summary": "An operator on the OFAC-sanctioned bulletproof host Aeza (AS210644) mass-scans internet-exposed AI image-generation (ComfyUI) and other GPU hosts and deploys cryptominers. The staging host is still live and VirusTotal-flagged as of 2026-09-10 (ports 8080/8081 up), holding large scan-result sets, 10+ miner builds, and directories masquerading as system/kubelet components for persistence.",
-    "tags": [
-      "cryptojacking",
-      "cryptomining",
-      "comfyui",
-      "gpu",
-      "aeza",
-      "sanctioned"
-    ],
-    "last_verified": "2026-12-08",
-    "last_seen_utc": "2026-11-24",
-    "stale_days": 14
-  },
-  {
     "id": "delivery-evriupdate-aeza-2026-07",
     "title": "Evri parcel-delivery phishing with authoritative DNS on sanctioned Aeza",
     "date": "2026-07-06",
@@ -47,8 +21,8 @@
       "sanctioned",
       "dns-on-bph"
     ],
-    "last_verified": "2026-12-08",
-    "last_seen_utc": "2026-12-08",
+    "last_verified": "2026-12-09",
+    "last_seen_utc": "2026-12-09",
     "stale_days": 0
   },
   {
@@ -74,9 +48,9 @@
       "vdsina",
       "cloudflare-fronted"
     ],
-    "last_verified": "2026-12-08",
+    "last_verified": "2026-12-09",
     "last_seen_utc": "2026-12-07",
-    "stale_days": 0
+    "stale_days": 1
   },
   {
     "id": "meshcentral-23-94-252-217-2026-06",
@@ -98,8 +72,8 @@
       "aeza",
       "remote-access"
     ],
-    "last_verified": "2026-12-08",
-    "last_seen_utc": "2026-12-08",
+    "last_verified": "2026-12-09",
+    "last_seen_utc": "2026-12-09",
     "stale_days": 0
   }
 ]
