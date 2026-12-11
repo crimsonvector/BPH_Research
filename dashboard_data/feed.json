@@ -21,9 +21,9 @@
       "sanctioned",
       "dns-on-bph"
     ],
-    "last_verified": "2026-12-10",
+    "last_verified": "2026-12-11",
     "last_seen_utc": "2026-12-10",
-    "stale_days": 0
+    "stale_days": 1
   },
   {
     "id": "darkseller-carding-market-2026-07",
@@ -48,9 +48,9 @@
       "vdsina",
       "cloudflare-fronted"
     ],
-    "last_verified": "2026-12-10",
-    "last_seen_utc": "2026-12-07",
-    "stale_days": 2
+    "last_verified": "2026-12-11",
+    "last_seen_utc": "2026-12-11",
+    "stale_days": 0
   },
   {
     "id": "meshcentral-23-94-252-217-2026-06",
@@ -72,8 +72,8 @@
       "aeza",
       "remote-access"
     ],
-    "last_verified": "2026-12-10",
+    "last_verified": "2026-12-11",
     "last_seen_utc": "2026-12-09",
-    "stale_days": 0
+    "stale_days": 1
   }
 ]
