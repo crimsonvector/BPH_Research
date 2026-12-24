@@ -50,8 +50,8 @@
     "vdsina",
     "cloudflare-fronted"
   ],
-  "last_verified": "2026-12-23",
+  "last_verified": "2026-12-24",
   "last_seen_utc": "2026-12-23",
-  "stale_days": 0,
+  "stale_days": 1,
   "vt_malicious": 0
 }
