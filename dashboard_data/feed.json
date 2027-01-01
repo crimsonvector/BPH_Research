@@ -21,7 +21,7 @@
       "sanctioned",
       "dns-on-bph"
     ],
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "last_seen_utc": "2026-12-31",
     "stale_days": 0
   },
@@ -48,7 +48,7 @@
       "vdsina",
       "cloudflare-fronted"
     ],
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "last_seen_utc": "2026-12-31",
     "stale_days": 0
   },
@@ -72,8 +72,8 @@
       "aeza",
       "remote-access"
     ],
-    "last_verified": "2026-12-31",
-    "last_seen_utc": "2026-12-30",
+    "last_verified": "2027-01-01",
+    "last_seen_utc": "2027-01-01",
     "stale_days": 0
   }
 ]
